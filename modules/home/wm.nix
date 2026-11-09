@@ -91,8 +91,8 @@ in {
           # Resizing
           cycleSizeForward = "Hyper+R";
           cycleWindowSecondarySpanForward = "Hyper+Shift+R";
-          "setContainerPrimarySpan.decrease10Percent" = "Hyper+Minus";
-          "setContainerPrimarySpan.increase10Percent" = "Hyper+Equal";
+          "resizeContainerPrimarySpan.shrink" = "Hyper+Minus";
+          "resizeContainerPrimarySpan.grow" = "Hyper+Equal";
           toggleContainerFullPrimarySpan = "Hyper+Return";
         }
         // (mkNumHotkeys "switchWorkspace" "Hyper")
