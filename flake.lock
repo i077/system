@@ -185,6 +185,22 @@
         "type": "github"
       }
     },
+    "homebrew-sill": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794434455,
+        "narHash": "sha256-G4eAWHr0yF7OKxgLT+KCCBuWaSSmZrSU+7NJcnQvM24=",
+        "owner": "Saffsanity",
+        "repo": "homebrew-sill",
+        "rev": "022e9577cdb8e35b655d72553523f8a2b1a7c839",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Saffsanity",
+        "repo": "homebrew-sill",
+        "type": "github"
+      }
+    },
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -447,6 +463,7 @@
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
+        "homebrew-sill": "homebrew-sill",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
         "nix-hot-pot": "nix-hot-pot",

@@ -24,6 +24,10 @@
       url = "github:Homebrew/homebrew-cask";
       flake = false;
     };
+    homebrew-sill = {
+      url = "github:Saffsanity/homebrew-sill";
+      flake = false;
+    };
 
     # Manage user environment with Nix
     home-manager.url = "github:nix-community/home-manager";

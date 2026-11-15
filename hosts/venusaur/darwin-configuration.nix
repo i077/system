@@ -1,4 +1,8 @@
-{flake, ...}: let
+{
+  flake,
+  inputs,
+  ...
+}: let
   hostName = "Venusaur";
 in {
   imports = [
@@ -23,6 +27,8 @@ in {
   # Enable touch ID for sudo
   security.pam.services.sudo_local.touchIdAuth = true;
 
+  nix-homebrew.taps."saffsanity/homebrew-sill" = inputs.homebrew-sill;
+
   # Host specific programs
   homebrew.casks = [
     "adobe-digital-editions"
@@ -38,6 +44,7 @@ in {
     "onedrive"
     "steam"
     "skim"
+    "saffsanity/sill/sill"
     "sony-ps-remote-play"
     "tailscale-app"
     "thingsmacsandboxhelper"
