@@ -28,6 +28,10 @@
       url = "github:Saffsanity/homebrew-sill";
       flake = false;
     };
+    homebrew-driceroland = {
+      url = "github:driceroland/homebrew-tap";
+      flake = false;
+    };
 
     # Manage user environment with Nix
     home-manager.url = "github:nix-community/home-manager";

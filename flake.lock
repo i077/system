@@ -185,6 +185,22 @@
         "type": "github"
       }
     },
+    "homebrew-driceroland": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795036025,
+        "narHash": "sha256-FfJ8M3fTAO5KhnSiaj2DgHLOpuqubdy2c1CPRWcQPKQ=",
+        "owner": "driceroland",
+        "repo": "homebrew-tap",
+        "rev": "4d4dbdfbbbaf28c5fd4ad26c4c9aaaab4c29d348",
+        "type": "github"
+      },
+      "original": {
+        "owner": "driceroland",
+        "repo": "homebrew-tap",
+        "type": "github"
+      }
+    },
     "homebrew-sill": {
       "flake": false,
       "locked": {
@@ -463,6 +479,7 @@
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
+        "homebrew-driceroland": "homebrew-driceroland",
         "homebrew-sill": "homebrew-sill",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",

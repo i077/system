@@ -28,6 +28,7 @@ in {
   security.pam.services.sudo_local.touchIdAuth = true;
 
   nix-homebrew.taps."saffsanity/homebrew-sill" = inputs.homebrew-sill;
+  nix-homebrew.taps."driceroland/homebrew-tap" = inputs.homebrew-driceroland;
 
   # Host specific programs
   homebrew.casks = [
@@ -42,6 +43,7 @@ in {
     "minecraft"
     "mullvad-vpn"
     "onedrive"
+    "driceroland/tap/search"
     "steam"
     "skim"
     "saffsanity/sill/sill"
