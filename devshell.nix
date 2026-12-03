@@ -13,6 +13,7 @@ perSystem.devshell.mkShell {
     (writeShellScriptBin "nix" ''
       ${lib.getExe nixVersions.latest} --extra-experimental-features "nix-command flakes" "$@"
     '')
+    nix-auth
     cachix
     jo
     nvd
