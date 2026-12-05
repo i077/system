@@ -44,6 +44,7 @@ in {
     "mullvad-vpn"
     "onedrive"
     "driceroland/tap/search"
+    "rex-app"
     "steam"
     "skim"
     "saffsanity/sill/sill"
