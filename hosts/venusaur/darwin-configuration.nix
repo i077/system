@@ -76,6 +76,7 @@ in {
     "Dark Reader for Safari" = 1438243180;
     Litterbox = 6805719216;
     "Kagi for Safari" = 1622835804;
+    "SingleFile for Safari" = 6444322545;
     "StopTheMadness Pro" = 6471380298;
     "uBlock Origin Lite" = 6745342698;
   };
