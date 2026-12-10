@@ -42,6 +42,7 @@ in {
     "helium-browser"
     "minecraft"
     "mullvad-vpn"
+    "netnewswire"
     "onedrive"
     "driceroland/tap/search"
     "rex-app"
@@ -64,7 +65,6 @@ in {
     Parcel = 375589283;
     Sofa = 1276554886;
     "Things 3" = 904280696;
-    Unread = 1363637349;
     Unwatched = 6477287463;
     Weathergraph = 1501958576;
     WhatsApp = 310633997;
