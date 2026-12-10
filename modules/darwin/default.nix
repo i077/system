@@ -66,7 +66,7 @@
 
   programs.zsh.enable = true;
 
-  environment.systemPackages = with pkgs; [coreutils obsidian];
+  environment.systemPackages = with pkgs; [coreutils];
 
   # Fonts
   fonts.packages =
