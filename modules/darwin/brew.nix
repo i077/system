@@ -36,16 +36,13 @@
 
     # Some default packages
     casks = [
-      "alt-tab"
       "betterdisplay"
       "firefox"
       "ghostty"
-      "homerow"
       "hyperkey"
       "jetbrains-toolbox"
       "kopiaui"
       "mac-mouse-fix"
-      "mediamate"
       "stats"
       "zed"
     ];
