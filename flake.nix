@@ -51,6 +51,8 @@
     # Sliding window manager
     omniwm.url = "github:mst-mkt/omniwm.nix";
     omniwm.inputs.nixpkgs.follows = "nixpkgs";
+
+    sonora.url = "github:sonorahq/sonora/stable";
   };
 
   nixConfig = {
