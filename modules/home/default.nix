@@ -32,6 +32,7 @@
       just
       jq
       mas
+      nh
       nil
       nixd
       nix-output-monitor

@@ -13,10 +13,10 @@ perSystem.devshell.mkShell {
     (writeShellScriptBin "nix" ''
       ${lib.getExe nixVersions.latest} --extra-experimental-features "nix-command flakes" "$@"
     '')
+    nh
     nix-auth
     cachix
     jo
-    nvd
     perSystem.self.formatter
   ];
 
