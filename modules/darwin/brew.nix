@@ -40,7 +40,6 @@
       "firefox"
       "ghostty"
       "hyperkey"
-      "jetbrains-toolbox"
       "kopiaui"
       "mac-mouse-fix"
       "stats"

@@ -66,11 +66,11 @@ in {
   nixpkgs.overlays = [
     (final: prev:
       # Map each package's last good revision data to an actual derivation from that revision
-        builtins.mapAttrs
-        (attr: data:
-          if packageStillBroken prev attr
-          then (nixpkgsRev data.nixpkgs_rev data.nixpkgs_hash).${attr}
-          else throw "${attr} builds successfully, but is still in broken overlay")
-        overlayDataForSystem)
+      builtins.mapAttrs
+      (attr: data:
+        if packageStillBroken prev attr
+        then (nixpkgsRev data.nixpkgs_rev data.nixpkgs_hash).${attr}
+        else throw "${attr} builds successfully, but is still in broken overlay")
+      overlayDataForSystem)
   ];
 }
